@@ -1,0 +1,17 @@
+# robots.txt - Doggers Shack Guadalajara
+User-agent: *
+Allow: /
+
+# Subpáginas SEO
+Allow: /donde-comer-hot-dogs-en-guadalajara/
+Allow: /hot-dogs-baratos-en-guadalajara/
+Allow: /comida-economica-en-la-calle-de-guadalajara/
+Allow: /comida-rapida-en-guadalajara/
+Allow: /hamburguesas-en-oblatos/
+Allow: /hot-dogs-buenos-en-oblatos/
+
+# Carpetas privadas o administrativas (ajustar si se crean)
+Disallow: /admin/
+Disallow: /private/
+
+Sitemap: https://doggersshack.com/sitemap.xml

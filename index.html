@@ -1,14 +1,91 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="es-MX" class="scroll-smooth">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ========== SEO: Título y descripción ========== -->
+    <title>Doggers Shack Guadalajara | Hot Dogs, Burgers y Malteadas</title>
     <meta name="description"
-        content="Doggers Shack - El futuro de la gastronomía rápida. Experimenta el sabor con tecnología de nivel empresarial y una calidad inigualable.">
+        content="Conoce Doggers Shack en Guadalajara: hot dogs gourmet, hamburguesas smash, papas crujientes y malteadas. Visítanos hoy o pide tus dogos a domicilio.">
     <meta name="keywords"
-        content="Doggers Shack, comida premium, franquicia tech, hotdogs gourmet, gastronomía innovadora">
-    <title>Doggers Shack | El Futuro del Sabor</title>
+        content="doggers shack guadalajara, hot dogs gourmet guadalajara,doggersshark donde comer hot dogs en guadalajara, los mejores dogos en guadalajara, dogos a domicilio guadalajara, hamburguesas smash guadalajara, malteadas guadalajara">
+    <meta name="author" content="Doggers Shack Guadalajara">
+
+    <!-- ========== SEO: Rastreo e indexación ========== -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://doggersshack.com/">
+    <link rel="alternate" hreflang="es-MX" href="https://doggersshack.com/">
+    <link rel="alternate" hreflang="x-default" href="https://doggersshack.com/">
+
+    <!-- ========== SEO: SEO local (Guadalajara, Jalisco) ========== -->
+    <meta name="geo.region" content="MX-JAL">
+    <meta name="geo.placename" content="Guadalajara">
+    <meta name="theme-color" content="#002266">
+
+    <!-- ========== SEO: Open Graph (WhatsApp, Facebook, Instagram) ========== -->
+    <meta property="og:type" content="restaurant.restaurant">
+    <meta property="og:site_name" content="Doggers Shack Guadalajara">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:url" content="https://doggersshack.com/">
+    <meta property="og:title" content="Doggers Shack Guadalajara | Hot Dogs, Burgers y Malteadas">
+    <meta property="og:description"
+        content="Hot dogs gourmet, hamburguesas smash, papas crujientes y malteadas en Guadalajara. Visítanos hoy o pide a domicilio.">
+    <!-- TODO: reemplazar por una foto propia 1200x630 (ej. https://doggersshack.com/img/og-doggers-shack.jpg) -->
+    <meta property="og:image"
+        content="https://images.unsplash.com/photo-1550547660-d9450f859349?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=630&q=80">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Hamburguesa y hot dog gourmet de Doggers Shack Guadalajara">
+
+    <!-- ========== SEO: Twitter / X Card ========== -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Doggers Shack Guadalajara | Hot Dogs, Burgers y Malteadas">
+    <meta name="twitter:description"
+        content="Hot dogs gourmet, hamburguesas smash, papas crujientes y malteadas en Guadalajara.">
+    <meta name="twitter:image"
+        content="https://images.unsplash.com/photo-1550547660-d9450f859349?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&h=630&q=80">
+    <meta name="twitter:image:alt" content="Hamburguesa y hot dog gourmet de Doggers Shack Guadalajara">
+
+    <!-- ========== SEO: Datos estructurados (JSON-LD) ========== -->
+    <!-- TODO: agregar address.streetAddress, telephone, openingHoursSpecification y sameAs (redes) cuando existan los datos reales -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://doggersshack.com/#website",
+                "url": "https://doggersshack.com/",
+                "name": "Doggers Shack Guadalajara",
+                "inLanguage": "es-MX",
+                "publisher": { "@id": "https://doggersshack.com/#restaurant" }
+            },
+            {
+                "@type": "FastFoodRestaurant",
+                "@id": "https://doggersshack.com/#restaurant",
+                "name": "Doggers Shack Guadalajara",
+                "alternateName": "Doggers Shack",
+                "url": "https://doggersshack.com/",
+                "description": "Hot dogs gourmet, hamburguesas smash, papas crujientes y malteadas en Guadalajara, Jalisco. Disponible en sucursal y a domicilio.",
+                "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+                "servesCuisine": ["Hot dogs", "Hamburguesas", "Papas fritas", "Malteadas"],
+                "hasMenu": "https://doggersshack.com/#menu",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Guadalajara",
+                    "addressRegion": "Jalisco",
+                    "addressCountry": "MX"
+                },
+                "areaServed": {
+                    "@type": "City",
+                    "name": "Guadalajara"
+                }
+            }
+        ]
+    }
+    </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -153,7 +230,7 @@
             <!-- Icono Rayo en el centro -->
             <i class="fa-solid fa-bolt text-brand-yellow text-2xl z-10 animate-pulse"></i>
         </div>
-        <h2 class="font-serif italic text-2xl mt-6 tracking-wider text-white">Doggers Shack</h2>
+        <p class="font-serif italic text-2xl mt-6 tracking-wider text-white">Doggers Shack</p>
         <p class="text-gray-500 text-sm mt-2 font-sans tracking-[0.2em] uppercase">Iniciando experiencia</p>
     </div>
 
@@ -163,14 +240,15 @@
             <div class="flex items-center justify-between h-20">
                 <!-- Logo -->
                 <div class="flex-shrink-0 cursor-pointer" onclick="window.scrollTo(0,0)">
-                    <h1 class="font-serif text-2xl md:text-3xl text-white font-bold tracking-tight">
+                    <p class="font-serif text-2xl md:text-3xl text-white font-bold tracking-tight"
+                        aria-label="Doggers Shack Guadalajara">
                         Doggers<br><span class="italic text-brand-blue leading-none">Shack</span>
-                        <i class="fa-solid fa-bolt text-brand-yellow text-xl ml-1 align-middle"></i>
-                    </h1>
+                        <i class="fa-solid fa-bolt text-brand-yellow text-xl ml-1 align-middle" aria-hidden="true"></i>
+                    </p>
                 </div>
 
                 <!-- Desktop Menu -->
-                <nav class="hidden md:flex space-x-8 items-center">
+                <nav class="hidden md:flex space-x-8 items-center" aria-label="Navegación principal">
                     <a href="#experiencia"
                         class="text-sm font-medium text-gray-300 hover:text-white transition-colors">La Experiencia</a>
                     <a href="#innovacion"
@@ -186,7 +264,8 @@
 
                 <!-- Mobile Menu Button -->
                 <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none"
+                        aria-label="Abrir menú de navegación" aria-controls="mobile-menu">
                         <i class="fa-solid fa-bars text-2xl"></i>
                     </button>
                 </div>
@@ -282,7 +361,8 @@
                             class="absolute inset-0 bg-brand-blue/10 mix-blend-overlay z-10 group-hover:bg-transparent transition-colors duration-500">
                         </div>
                         <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
-                            alt="Hamburguesa gourmet de alta calidad"
+                            alt="Hamburguesa smash gourmet con queso derretido de Doggers Shack Guadalajara"
+                            width="1000" height="500" loading="lazy" decoding="async"
                             class="w-full h-[500px] object-cover transform scale-105 group-hover:scale-110 transition-transform duration-700">
 
                         <!-- Etiqueta flotante -->
@@ -392,8 +472,10 @@
             <div class="grid grid-cols-1 lg:grid-cols-2 h-auto lg:h-[80vh]">
                 <!-- Panel Izquierdo (Imagen) -->
                 <div class="relative h-[400px] lg:h-full overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75bb699?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
-                        alt="Hamburguesas y Malteadas" class="w-full h-full object-cover parallax-bg">
+                    <img src="https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=1200&h=800&q=80"
+                        alt="Hamburguesa doble con queso y papas fritas, del menú de Doggers Shack Guadalajara"
+                        width="1200" height="800" loading="lazy" decoding="async"
+                        class="w-full h-full object-cover parallax-bg">
                     <div
                         class="absolute inset-0 bg-gradient-to-r from-brand-darker lg:from-transparent to-transparent opacity-90 lg:opacity-0">
                     </div>
@@ -409,7 +491,8 @@
                     <div class="flex items-center gap-4">
                         <div class="w-12 h-12 bg-gray-800 rounded-full overflow-hidden border-2 border-brand-blue">
                             <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80"
-                                alt="Usuario" class="w-full h-full object-cover">
+                                alt="Foto de perfil del autor de la reseña" width="200" height="200" loading="lazy"
+                                decoding="async" class="w-full h-full object-cover">
                         </div>
                         <div>
                             <p class="text-white font-bold">Tech Innovator Magazine</p>
@@ -514,21 +597,47 @@
                 <div>
                     <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Social</h4>
                     <div class="flex space-x-4">
-                        <a href="#"
+                        <a href="#" aria-label="Instagram de Doggers Shack Guadalajara"
                             class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-brand-blue hover:text-white transition-all">
                             <i class="fa-brands fa-instagram"></i>
                         </a>
-                        <a href="#"
+                        <a href="#" aria-label="X (Twitter) de Doggers Shack Guadalajara"
                             class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-brand-blue hover:text-white transition-all">
                             <i class="fa-brands fa-twitter"></i>
                         </a>
-                        <a href="#"
+                        <a href="#" aria-label="LinkedIn de Doggers Shack"
                             class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center text-gray-400 hover:bg-brand-blue hover:text-white transition-all">
                             <i class="fa-brands fa-linkedin-in"></i>
                         </a>
                     </div>
                 </div>
             </div>
+            <!-- Menú inferior: enlaces a las subpáginas SEO -->
+            <nav class="border-t border-gray-800 pt-8 mb-8" aria-labelledby="footer-busquedas">
+                <h2 id="footer-busquedas" class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Hot dogs y
+                    comida en Guadalajara</h2>
+                <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-2">
+                    <li><a href="/donde-comer-hot-dogs-en-guadalajara/"
+                            class="text-gray-400 hover:text-brand-blue transition-colors text-sm">Dónde comer hot dogs en
+                            Guadalajara</a></li>
+                    <li><a href="/hot-dogs-baratos-en-guadalajara/"
+                            class="text-gray-400 hover:text-brand-blue transition-colors text-sm">Hot dogs baratos en
+                            Guadalajara</a></li>
+                    <li><a href="/comida-economica-en-la-calle-de-guadalajara/"
+                            class="text-gray-400 hover:text-brand-blue transition-colors text-sm">Comida económica en la
+                            calle de Guadalajara</a></li>
+                    <li><a href="/comida-rapida-en-guadalajara/"
+                            class="text-gray-400 hover:text-brand-blue transition-colors text-sm">Comida rápida en
+                            Guadalajara</a></li>
+                    <li><a href="/hamburguesas-en-oblatos/"
+                            class="text-gray-400 hover:text-brand-blue transition-colors text-sm">Hamburguesas en
+                            Oblatos</a></li>
+                    <li><a href="/hot-dogs-buenos-en-oblatos/"
+                            class="text-gray-400 hover:text-brand-blue transition-colors text-sm">Hot dogs buenos en
+                            Oblatos</a>
+                    </li>
+                </ul>
+            </nav>
             <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
                 <p class="text-gray-500 text-sm">© 2026 Doggers Shack. Todos los derechos reservados.</p>
                 <p class="text-gray-500 text-sm">Diseñado con <i class="fa-solid fa-heart text-brand-blue mx-1"></i>
@@ -539,7 +648,7 @@
 
     <!-- Botón Flotante WhatsApp -->
     <a href="https://wa.me/5211234567890?text=Hola,%20me%20gustar%C3%ADa%20vivir%20la%20experiencia%20Doggers%20Shack."
-        target="_blank" rel="noopener noreferrer"
+        target="_blank" rel="noopener noreferrer" aria-label="Pedir por WhatsApp a Doggers Shack Guadalajara"
         class="fixed bottom-6 right-6 w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center text-white text-3xl shadow-[0_4px_20px_rgba(37,211,102,0.4)] hover:scale-110 hover:bg-[#20bd5a] transition-all duration-300 z-50 animate-bounce">
         <i class="fa-brands fa-whatsapp"></i>
     </a>
